@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T15:35:14.845Z",
+  "fetchedAt": "2026-12-04T21:21:44.941Z",
   "user": "Laptopmini",
   "repos": [
     {
@@ -9,7 +9,7 @@
       "language": "TypeScript",
       "stars": 0,
       "createdAt": "2026-10-16T01:27:05.000Z",
-      "pushedAt": "2026-12-02T11:34:09.000Z",
+      "pushedAt": "2026-12-03T15:35:20.000Z",
       "readme": "My personal site and résumé, with an AI agent that answers questions about my career and replies with interactive cards instead of walls of text."
     },
     {
@@ -64,6 +64,19 @@
     }
   ],
   "contributions": [
+    {
+      "kind": "pr",
+      "state": "open",
+      "title": "docs(ecosystem): add ps5-agentic-ui to catalogs",
+      "repo": "a2ui-project/a2ui",
+      "number": 4269,
+      "url": "https://github.com/a2ui-project/a2ui/pull/4269",
+      "createdAt": "2026-11-17T08:03:52.000Z",
+      "updatedAt": "2026-12-03T18:13:28.000Z",
+      "comments": 2,
+      "additions": 4,
+      "deletions": 3
+    },
     {
       "kind": "pr",
       "state": "open",
@@ -170,19 +183,6 @@
       "createdAt": "2026-11-23T17:47:42.000Z",
       "updatedAt": "2026-11-23T17:47:42.000Z",
       "comments": 0
-    },
-    {
-      "kind": "pr",
-      "state": "open",
-      "title": "docs(ecosystem): add ps5-agentic-ui to catalogs",
-      "repo": "a2ui-project/a2ui",
-      "number": 4269,
-      "url": "https://github.com/a2ui-project/a2ui/pull/4269",
-      "createdAt": "2026-11-17T08:03:52.000Z",
-      "updatedAt": "2026-11-19T11:44:31.000Z",
-      "comments": 1,
-      "additions": 4,
-      "deletions": 3
     },
     {
       "kind": "pr",
