@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T23:54:30.457Z",
+  "fetchedAt": "2026-12-10T03:55:14.591Z",
   "user": "Laptopmini",
   "repos": [
     {
@@ -9,7 +9,7 @@
       "language": "TypeScript",
       "stars": 0,
       "createdAt": "2026-10-16T01:27:05.000Z",
-      "pushedAt": "2026-12-08T02:46:07.000Z",
+      "pushedAt": "2026-12-08T23:54:35.000Z",
       "readme": "My personal site and résumé, with an AI agent that answers questions about my career and replies with interactive cards instead of walls of text."
     },
     {
@@ -64,6 +64,41 @@
     }
   ],
   "contributions": [
+    {
+      "kind": "issue",
+      "state": "closed",
+      "title": "🐛 Bug: channels-core warns \"clone() dropped resolvingPeerCeiling\" on every turn with its own HttpAgent",
+      "repo": "CopilotKit/CopilotKit",
+      "number": 8218,
+      "url": "https://github.com/CopilotKit/CopilotKit/issues/8218",
+      "createdAt": "2026-11-05T02:19:59.000Z",
+      "updatedAt": "2026-12-09T22:56:07.000Z",
+      "comments": 2
+    },
+    {
+      "kind": "issue",
+      "state": "closed",
+      "title": "🐛 Bug: Intelligence runs log two `[ag-ui][enforce]` warnings per event for `organization_id` and `project_id`",
+      "repo": "CopilotKit/CopilotKit",
+      "number": 8251,
+      "url": "https://github.com/CopilotKit/CopilotKit/issues/8251",
+      "createdAt": "2026-11-06T18:12:01.000Z",
+      "updatedAt": "2026-12-09T21:48:21.000Z",
+      "comments": 0
+    },
+    {
+      "kind": "pr",
+      "state": "merged",
+      "title": "fix(shared): strip the organization and project ids Intelligence adds to relayed events",
+      "repo": "CopilotKit/CopilotKit",
+      "number": 8252,
+      "url": "https://github.com/CopilotKit/CopilotKit/pull/8252",
+      "createdAt": "2026-11-06T18:13:41.000Z",
+      "updatedAt": "2026-12-09T21:48:20.000Z",
+      "comments": 5,
+      "additions": 45,
+      "deletions": 11
+    },
     {
       "kind": "pr",
       "state": "open",
@@ -383,30 +418,6 @@
       "comments": 1
     },
     {
-      "kind": "pr",
-      "state": "open",
-      "title": "fix(shared): strip the organization and project ids Intelligence adds to relayed events",
-      "repo": "CopilotKit/CopilotKit",
-      "number": 8252,
-      "url": "https://github.com/CopilotKit/CopilotKit/pull/8252",
-      "createdAt": "2026-11-06T18:13:41.000Z",
-      "updatedAt": "2026-11-06T18:54:31.000Z",
-      "comments": 4,
-      "additions": 45,
-      "deletions": 11
-    },
-    {
-      "kind": "issue",
-      "state": "open",
-      "title": "🐛 Bug: Intelligence runs log two `[ag-ui][enforce]` warnings per event for `organization_id` and `project_id`",
-      "repo": "CopilotKit/CopilotKit",
-      "number": 8251,
-      "url": "https://github.com/CopilotKit/CopilotKit/issues/8251",
-      "createdAt": "2026-11-06T18:12:01.000Z",
-      "updatedAt": "2026-11-06T18:12:01.000Z",
-      "comments": 0
-    },
-    {
       "kind": "issue",
       "state": "closed",
       "title": "[Bug]: .NET `./build.sh --test` provisions only the .NET 10 runtime, so net8.0/net9.0 test runs abort",
@@ -416,17 +427,6 @@
       "createdAt": "2026-11-03T23:12:46.000Z",
       "updatedAt": "2026-11-06T06:38:24.000Z",
       "comments": 1
-    },
-    {
-      "kind": "issue",
-      "state": "closed",
-      "title": "[Bug]: AbstractAgent.clone() leaves out resolvingPeerCeiling, so a clone is missing an own field a fresh agent has",
-      "repo": "ag-ui-protocol/ag-ui",
-      "number": 3315,
-      "url": "https://github.com/ag-ui-protocol/ag-ui/issues/3315",
-      "createdAt": "2026-11-05T02:13:07.000Z",
-      "updatedAt": "2026-11-06T00:38:21.000Z",
-      "comments": 0
     }
   ]
 }
