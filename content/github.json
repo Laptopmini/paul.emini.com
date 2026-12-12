@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T06:23:30.844Z",
+  "fetchedAt": "2026-12-12T06:20:57.972Z",
   "user": "Laptopmini",
   "repos": [
     {
@@ -9,7 +9,7 @@
       "language": "TypeScript",
       "stars": 0,
       "createdAt": "2026-10-16T01:27:05.000Z",
-      "pushedAt": "2026-12-10T03:55:18.000Z",
+      "pushedAt": "2026-12-11T06:23:35.000Z",
       "readme": "My personal site and résumé, with an AI agent that answers questions about my career and replies with interactive cards instead of walls of text."
     },
     {
@@ -72,10 +72,47 @@
       "number": 4269,
       "url": "https://github.com/a2ui-project/a2ui/pull/4269",
       "createdAt": "2026-11-17T08:03:52.000Z",
-      "updatedAt": "2026-12-10T18:49:41.000Z",
-      "comments": 2,
+      "updatedAt": "2026-12-11T21:37:54.000Z",
+      "comments": 3,
       "additions": 4,
       "deletions": 3
+    },
+    {
+      "kind": "issue",
+      "state": "closed",
+      "title": "🚀 Feature Request: docs.copilotkit.ai: show a progress bar during client navigations",
+      "repo": "CopilotKit/CopilotKit",
+      "number": 7823,
+      "url": "https://github.com/CopilotKit/CopilotKit/issues/7823",
+      "createdAt": "2026-10-14T21:22:42.000Z",
+      "updatedAt": "2026-12-11T15:58:25.000Z",
+      "comments": 1
+    },
+    {
+      "kind": "pr",
+      "state": "merged",
+      "title": "feat(shell-docs): show a progress bar during client navigations",
+      "repo": "CopilotKit/CopilotKit",
+      "number": 7824,
+      "url": "https://github.com/CopilotKit/CopilotKit/pull/7824",
+      "createdAt": "2026-10-14T21:30:21.000Z",
+      "updatedAt": "2026-12-11T15:58:23.000Z",
+      "comments": 7,
+      "additions": 117,
+      "deletions": 0
+    },
+    {
+      "kind": "pr",
+      "state": "open",
+      "title": "feat(react-core): add CopilotKitHeadlessProvider to /v2/headless",
+      "repo": "CopilotKit/CopilotKit",
+      "number": 8033,
+      "url": "https://github.com/CopilotKit/CopilotKit/pull/8033",
+      "createdAt": "2026-10-27T21:41:47.000Z",
+      "updatedAt": "2026-12-11T14:52:03.000Z",
+      "comments": 3,
+      "additions": 1703,
+      "deletions": 1093
     },
     {
       "kind": "issue",
@@ -185,19 +222,6 @@
       "deletions": 0
     },
     {
-      "kind": "pr",
-      "state": "open",
-      "title": "feat(react-core): add CopilotKitHeadlessProvider to /v2/headless",
-      "repo": "CopilotKit/CopilotKit",
-      "number": 8033,
-      "url": "https://github.com/CopilotKit/CopilotKit/pull/8033",
-      "createdAt": "2026-10-27T21:41:47.000Z",
-      "updatedAt": "2026-11-26T13:42:08.000Z",
-      "comments": 2,
-      "additions": 1703,
-      "deletions": 1093
-    },
-    {
       "kind": "issue",
       "state": "open",
       "title": "Desktop setup: the AI provider key fields don't say where the key is kept",
@@ -266,19 +290,6 @@
       "createdAt": "2026-11-16T02:46:17.000Z",
       "updatedAt": "2026-11-16T02:46:17.000Z",
       "comments": 0
-    },
-    {
-      "kind": "pr",
-      "state": "open",
-      "title": "feat(shell-docs): show a progress bar during client navigations",
-      "repo": "CopilotKit/CopilotKit",
-      "number": 7824,
-      "url": "https://github.com/CopilotKit/CopilotKit/pull/7824",
-      "createdAt": "2026-10-14T21:30:21.000Z",
-      "updatedAt": "2026-11-16T02:45:10.000Z",
-      "comments": 7,
-      "additions": 117,
-      "deletions": 0
     },
     {
       "kind": "issue",
@@ -415,17 +426,6 @@
       "url": "https://github.com/CopilotKit/CopilotKit/issues/8283",
       "createdAt": "2026-11-09T21:50:06.000Z",
       "updatedAt": "2026-11-09T21:50:40.000Z",
-      "comments": 1
-    },
-    {
-      "kind": "issue",
-      "state": "closed",
-      "title": "[Bug]: .NET `./build.sh --test` provisions only the .NET 10 runtime, so net8.0/net9.0 test runs abort",
-      "repo": "ag-ui-protocol/ag-ui",
-      "number": 3307,
-      "url": "https://github.com/ag-ui-protocol/ag-ui/issues/3307",
-      "createdAt": "2026-11-03T23:12:46.000Z",
-      "updatedAt": "2026-11-06T06:38:24.000Z",
       "comments": 1
     }
   ]
