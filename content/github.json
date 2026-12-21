@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T17:36:10.169Z",
+  "fetchedAt": "2026-12-21T21:26:24.910Z",
   "user": "Laptopmini",
   "repos": [
     {
@@ -9,7 +9,7 @@
       "language": "TypeScript",
       "stars": 0,
       "createdAt": "2026-10-16T01:27:05.000Z",
-      "pushedAt": "2026-12-19T17:27:05.000Z",
+      "pushedAt": "2026-12-20T17:36:14.000Z",
       "readme": "My personal site and résumé, with an AI agent that answers questions about my career and replies with interactive cards instead of walls of text."
     },
     {
@@ -72,7 +72,7 @@
       "number": 4269,
       "url": "https://github.com/a2ui-project/a2ui/pull/4269",
       "createdAt": "2026-11-17T08:03:52.000Z",
-      "updatedAt": "2026-12-11T21:37:54.000Z",
+      "updatedAt": "2026-12-21T17:02:09.000Z",
       "comments": 3,
       "additions": 4,
       "deletions": 3
