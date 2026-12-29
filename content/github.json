@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T23:11:21.122Z",
+  "fetchedAt": "2026-12-29T20:37:05.571Z",
   "user": "Laptopmini",
   "repos": [
     {
@@ -9,7 +9,7 @@
       "language": "TypeScript",
       "stars": 0,
       "createdAt": "2026-10-16T01:27:05.000Z",
-      "pushedAt": "2026-12-27T18:20:55.000Z",
+      "pushedAt": "2026-12-28T23:11:25.000Z",
       "readme": "My personal site and résumé, with an AI agent that answers questions about my career and replies with interactive cards instead of walls of text."
     },
     {
@@ -64,6 +64,17 @@
     }
   ],
   "contributions": [
+    {
+      "kind": "issue",
+      "state": "open",
+      "title": "🚀 Feature Request: Let learned-skill delivery read from a custom skill source",
+      "repo": "CopilotKit/CopilotKit",
+      "number": 8284,
+      "url": "https://github.com/CopilotKit/CopilotKit/issues/8284",
+      "createdAt": "2026-11-09T21:55:06.000Z",
+      "updatedAt": "2026-12-29T03:48:19.000Z",
+      "comments": 3
+    },
     {
       "kind": "pr",
       "state": "open",
@@ -161,17 +172,6 @@
       "comments": 1,
       "additions": 86,
       "deletions": 15
-    },
-    {
-      "kind": "issue",
-      "state": "open",
-      "title": "🚀 Feature Request: Let learned-skill delivery read from a custom skill source",
-      "repo": "CopilotKit/CopilotKit",
-      "number": 8284,
-      "url": "https://github.com/CopilotKit/CopilotKit/issues/8284",
-      "createdAt": "2026-11-09T21:55:06.000Z",
-      "updatedAt": "2026-12-02T16:27:52.000Z",
-      "comments": 2
     },
     {
       "kind": "pr",
